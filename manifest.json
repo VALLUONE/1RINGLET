@@ -1,0 +1,19 @@
+{
+ "name": "1Ringlet",
+ "short_name": "1Ringlet",
+ "display": "standalone",
+ "background_color": "#6fb2ff",
+ "theme_color": "#6fb2ff",
+ "icons": [
+  {
+   "src": "ikon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
